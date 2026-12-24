@@ -10,6 +10,21 @@ EF Core, PostgreSQL, JWT auth) with a **Next.js / TypeScript** storefront.
 > available there); build it with the .NET 8 SDK using the instructions below.
 > The frontend was verified with `tsc --noEmit` (clean).
 
+## Live demo
+
+**Demo URL:** _coming soon (Vercel deployment in progress)_
+
+The frontend can run standalone as a demo without the backend: with
+`NEXT_PUBLIC_DEMO_MODE=true` it uses an in-browser mock API (same 12 seeded
+products, same pricing rules — SAVE10, $6.99 shipping free from $75 — cart and
+orders in localStorage, demo login `demo@demo.local` / `Demo123456!`). A
+banner makes demo mode explicit. Without that flag it talks to the real
+ASP.NET Core API at `NEXT_PUBLIC_API_URL`, and only falls back to demo mode if
+the API is unreachable.
+
+Deploy on Vercel: import this repository, set **Root Directory** to
+`frontend`, add environment variable `NEXT_PUBLIC_DEMO_MODE=true`, deploy.
+
 ## Architecture
 
 ```mermaid
