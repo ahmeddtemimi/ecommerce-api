@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+*.user
+*.db
+*.db-shm
+*.db-wal
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Env / OS / editors
+.env*.local
+.DS_Store
+.vs/
+.vscode/
+.idea/
